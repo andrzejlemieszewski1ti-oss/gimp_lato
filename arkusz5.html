@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+    }
+    header, .images, footer {
+        padding: 10px;
+        border: 2px solid black;
+        text-align: center;     
+    }
+    main {
+        border: 2px solid black;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+    }
+    .lewa {
+        border: 2px solid black;
+        width: 40%;
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .prawa {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+    }
+    .nawigacja {
+        border: 2px solid black;
+        height: 98px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .prawasekcja {
+        border: 2px solid black;
+        height: 98px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+            span{
+            position: absolute;
+        }
+</style>
+</head>
+<body>
+        <span><a href="index.html">Back</a></span>
+    <header>Blok nagłowkowy
+      <img src="02.jpg" alt="">
+    </header>
+    <nav class="images">Blok sekcji obrazow</nav>
+    <main>
+        <section class="lewa">Sekcja lewa</section>
+        <section class="prawa">
+            <nav class="nawigacja">Blok nawigacyjny</nav>
+            <section class="prawasekcja">Blok sekcji prawej</section>
+        </section>
+    </main>
+    <footer>Blok stopki</footer>
+
+</body>
+</html>

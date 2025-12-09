@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+        }
+
+        aside {
+            width: 200px;
+            border: 1px solid #aaa;
+        }
+
+        article {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        header, nav, main, footer {
+            padding: 20px;
+            border-bottom: 1px solid #aaa;
+            flex: 1;
+        }
+        span{
+            position: relative;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <span><a href="index.html">Back</a></span>
+    <aside>Blok boczny
+      <img src="obraz.jpg" alt="">
+    </aside>
+
+    <article class="wrapper">
+        <header>Block nagłówkowy</header>
+        <nav>Blok nawigacyjny</nav>
+        <main>Blok główny</main>
+        <footer>Blok stopki</footer>
+    </article>
+
+</body>
+</html>
